@@ -6,12 +6,14 @@ Welcome to my GitHub!
 I’m passionate about building things that solve real problems, exploring new technologies, and continuously leveling up my skills.
 
 ### 💻 Languages  
-- C  
+- C
+- C++
 - Python  
 
 ### 🛠️ Tools & Technologies  
-- Git & GitHub  
-- VS Code
+- AutoCad
+- Git
+
   
 ## 📈 My Goals
 - Master DSA & algorithms  
