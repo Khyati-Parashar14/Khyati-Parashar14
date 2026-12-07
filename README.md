@@ -13,6 +13,10 @@ I’m passionate about building things that solve real problems, exploring new t
 ### 🛠️ Tools & Technologies  
 - AutoCad
 - Git
+- Github
+- kiro
+- MATLAB
+  
 
   
 ## 📈 My Goals
